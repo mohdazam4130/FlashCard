@@ -1,0 +1,17 @@
+[
+  {
+    "name": "John",
+    "email": "joh@gmail.com",
+    "password": "$2b$10$duBj1lrv3vx6dr6nYaTo1uOjDlGOogagKAp.Wvl4xuO.0vHHqepkq"
+  },
+  {
+    "name": "John",
+    "email": "john@gmail.com",
+    "password": "$2b$10$1NdGeh0zbiMHGze/XWb7Oe0ISQPbtCdVr9i55nbl/mvoXgrsTvYbi"
+  },
+  {
+    "name": "Nina",
+    "email": "nina@gmail.com",
+    "password": "$2b$10$DCoSS4npOYpvfk4vg4Pe3uAXDzbL9Mgj7Hp9nSNp7qy9lc.GM2SXy"
+  }
+]
